@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hey there, I'm Deepam Chavhan!
 
-<!--
-**deepamchavhan/deepamchavhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Cloud & DevOps Engineer** | AWS | Terraform | Docker | Kubernetes | CI/CD | Azure
 
-Here are some ideas to get you started:
+I'm passionate about automating infrastructure and deploying scalable applications.  
+Currently exploring **Terraform modules, CI/CD pipelines, and container orchestration**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧰 Tech Stack
+- ☁️ **Cloud:** AWS, Azure  
+- 🧱 **IaC:** Terraform, CloudFormation  
+- 🐳 **Containers:** Docker, Kubernetes  
+- ⚙️ **CI/CD:** GitHub Actions, Jenkins  
+- 💻 **Scripting:** Python, Bash  
+- 🗃️ **Databases:** RDS, DynamoDB  
+
+---
+
+### 📂 Featured Projects
+| Project | Description |
+|----------|-------------|
+| [Terraform AWS Infra](https://github.com/deepamchavhan/terraform-aws-infra) | VPC, EC2, RDS, S3 built via Terraform |
+| [Flask CI/CD Pipeline](https://github.com/deepamchavhan/flask-cicd-aws) | Flask app deployed using Docker + GitHub Actions + ECS |
+| [Kubernetes Deployment](https://github.com/deepamchavhan/k8s-flask-deploy) | Flask app deployed to Kubernetes cluster |
+
+---
+
+📫 **Connect with me:** [LinkedIn](https://linkedin.com/in/deepamchavhan)
